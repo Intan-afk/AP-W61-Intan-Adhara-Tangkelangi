@@ -3,5 +3,8 @@
     Vehicle is moving
     Car is moving
 
-    Vehicle v1 = new Vehicle();
-    Vehicle v2 = new Car();
+    Vehicle v1 = new Vehicle(); (karena kode ini untuk memanggil dirinya sendiri, diclass nya sendiri )
+    Vehicle v2 = new Car(); (kalau ini kenapa dia cetak car is moving? karena dia override dari induknya, dan methodnya ada didalam induknya, dia hanya menggubah atau menimpa method tersebut)
+
+
+    
